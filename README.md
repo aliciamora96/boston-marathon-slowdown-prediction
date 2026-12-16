@@ -1,5 +1,6 @@
 # Predicting a Runner's Slowdown Ratio by the Halfway Point
 BA810 Supervised Machine Learning · Boston University · Fall 2026
+
 Team A1-01: Alicia Mora, Sree Maanasa Dandu, Tobey Fung, Weiran Wang
 
 ---
