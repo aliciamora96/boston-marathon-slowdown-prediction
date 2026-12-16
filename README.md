@@ -54,6 +54,15 @@ We grouped the test runners by finish time to see who the model predicts well (g
 - **Elevation:** adjust each segment's pace for its slope, since Boston's downhill start and Newton hills shape how runners pace
 - **Other races:** test the model on other marathons and make it reusable for any course, not just Boston
 
+## Gen AI disclosure
+- **Topic understanding:** We used Claude and ChatGPT to better understand `scikit-learn` and supervised machine learning concepts, including search methods, KNN, cross-validation, error types and ensembles, and how to apply lab code in our project.
+- **Brainstorming & debugging:** Each member used Claude or ChatGPT to scope the project, understand each part of the workflow, and get code suggestions. For example, Claude suggested `k_features = "parsimonious"` for feature selection, and choosing CV MAE over RMSE for comparability.
+- **Review & verification:** Each member reviewed another's work, using Claude and ChatGPT to understand the code, run consistency checks and suggest improvements aligned with our proposal.
+- **Organization & meetings:** Claude helped track deadlines from course and project files; Gemini and Yogurt recorded meetings and produced summaries.
+- **Polishing text:** We used AI to polish text and markdown formatting.
+
+The full statement is at the end of the notebook.
+
 ## Repository
 | File | Description |
 |---|---|
